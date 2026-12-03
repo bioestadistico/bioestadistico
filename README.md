@@ -19,18 +19,6 @@ Skill para asistentes de IA que guía paso a paso la elaboración de un estudio 
 - Descarga directa: [ruta-maestra.zip](https://github.com/bioestadistico/ruta-maestra/releases/latest/download/ruta-maestra.zip)
 - Guía e instalación: [ruta48.com](https://ruta48.com/ruta-maestra-de-la-investigacion-cientifica/)
 
-## Otras publicaciones
-
-- *Niveles de investigación: una clasificación emergente fundamentada en el análisis de datos para la investigación científica* (presentado en el Senado de la República, Ciudad de México, 2025)
-- [Taxonomía de la investigación en Salud Pública basada en la complejidad del análisis de datos](https://ojs.sanidad.gob.es/index.php/resp/article/download/1400/2091/14613), *Revista Española de Salud Pública*, 2026
-- *Seminarios de Investigación Científica*
-- *Cómo elegir tu línea de investigación*
-- *Cómo validar un instrumento*, 2.ª edición
-
-## Formación
-
-Desde 2010 ha diseñado 12 programas de entrenamiento en investigación científica. Catálogo: [bioestadistico.com/catalogo-de-cursos](https://bioestadistico.com/catalogo-de-cursos)
-
 ## Dónde encontrarlo
 
 - Web: [josesupo.com](https://josesupo.com)
