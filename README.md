@@ -1,6 +1,6 @@
 # José Supo
 
-**Médico · Especialista en Estadística · Bioestadístico · Maestro en Ciencias Médicas**
+**Médico Cirujano · Doctor en Ciencias · Especialista en Estadística · Bioestadístico**
 
 Investigador científico y profesor universitario en Perú. Fundador y director de [BIOESTADISTICO](https://bioestadistico.com) y presidente de [SINCIE](https://sincie.com), una sociedad académica con más de 2600 investigadores en más de 15 países de habla hispana. Autor de 24 libros sobre investigación científica.
 
